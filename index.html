@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSIST MED | Gestão Hospitalar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Quer sua<br>clínica em boas<br>mãos?</h1>
+
+            <div class="hero-bottom">
+                <p>
+                    Uma plataforma desenvolvida para integrar processos,
+                    organizar informações e facilitar a administração de
+                    hospitais e clínicas.
+                </p>
+
+                <a class="button" href="#login">
+                    ENTRAR EM CONTATO
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="about">
+
+            <div class="about-text">
+                <h2>Conheça a<br>ASSIST MED</h2>
+
+                <p>
+                    ASSIST MED é uma proposta de sistema integrado de
+                    gestão hospitalar e clínica, criada para facilitar
+                    a administração dos serviços de saúde.
+                </p>
+
+                <p>
+                    A plataforma reúne diferentes setores em um único
+                    ambiente digital, permitindo organizar informações,
+                    acompanhar atendimentos e otimizar processos
+                    administrativos e operacionais.
+                </p>
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1100&q=85"
+                alt="Profissional de saúde"
+                class="about-image"
+            >
+
+        </section>
+
+        <section class="login-section" id="login">
+
+            <div class="login-copy">
+                <h2>ASSIST MED</h2>
+
+                <h3>Acesso ao sistema</h3>
+
+                <p>
+                    Bem-vindo à plataforma de gestão hospitalar.
+                    Entre com suas credenciais para acessar as
+                    funcionalidades disponíveis conforme seu
+                    perfil de usuário.
+                </p>
+            </div>
+
+            <form class="login-form"
+                onsubmit="event.preventDefault(); alert('Demonstração: conecte este formulário ao sistema de autenticação.');">
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+
+                <label for="senha">Senha</label>
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    required
+                >
+
+                <button type="submit">
+                    Entrar no sistema
+                </button>
+
+                <small>
+                    Seu nome de perfil no Canva não será compartilhado.
+                    Nunca envie senhas.
+                </small>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
