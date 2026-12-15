@@ -4,108 +4,400 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ASSIST MED - Plataforma integrada de gestão hospitalar e clínica.">
+
     <title>ASSIST MED | Gestão Hospitalar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header class="hero">
-        <div class="hero-overlay"></div>
+    
 
-        <div class="hero-content">
-            <h1>Quer sua<br>clínica em boas<br>mãos?</h1>
+    <header class="header">
 
-            <div class="hero-bottom">
-                <p>
-                    Uma plataforma desenvolvida para integrar processos,
-                    organizar informações e facilitar a administração de
-                    hospitais e clínicas.
-                </p>
+        <a href="#" class="logo">
+            <span class="logo-icon">+</span>
+            <span>ASSIST<span class="logo-highlight">MED</span></span>
+        </a>
 
-                <a class="button" href="#login">
-                    ENTRAR EM CONTATO
-                </a>
-            </div>
-        </div>
+        <nav class="navigation">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#recursos">Recursos</a>
+            <a href="#login" class="nav-button">Acessar sistema</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+            ☰
+        </button>
+
     </header>
+
 
     <main>
 
-        <section class="about">
+     
 
-            <div class="about-text">
-                <h2>Conheça a<br>ASSIST MED</h2>
+        <section class="hero" id="inicio">
 
-                <p>
-                    ASSIST MED é uma proposta de sistema integrado de
-                    gestão hospitalar e clínica, criada para facilitar
-                    a administração dos serviços de saúde.
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    TECNOLOGIA PARA A SAÚDE
+                </span>
+
+                <h1>
+                    Gestão inteligente.<br>
+                    <span>Saúde em boas mãos.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Simplifique a administração da sua instituição de saúde
+                    com uma plataforma desenvolvida para integrar processos,
+                    organizar informações e facilitar a gestão hospitalar.
                 </p>
 
-                <p>
-                    A plataforma reúne diferentes setores em um único
-                    ambiente digital, permitindo organizar informações,
-                    acompanhar atendimentos e otimizar processos
-                    administrativos e operacionais.
-                </p>
+                <div class="hero-actions">
+
+                    <a href="#login" class="primary-button">
+                        Acessar plataforma
+                        <span>→</span>
+                    </a>
+
+                    <a href="#sobre" class="secondary-button">
+                        Conheça o sistema
+                    </a>
+
+                </div>
+
+                <div class="hero-benefits">
+
+                    <div class="benefit">
+                        <span class="benefit-icon">✓</span>
+                        Gestão integrada
+                    </div>
+
+                    <div class="benefit">
+                        <span class="benefit-icon">✓</span>
+                        Informações organizadas
+                    </div>
+
+                </div>
+
             </div>
 
-            <img
-                src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1100&q=85"
-                alt="Profissional de saúde"
-                class="about-image"
-            >
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=85"
+                    alt="Profissionais trabalhando em ambiente hospitalar"
+                >
+
+                <div class="image-card">
+                    <div class="image-card-icon">✚</div>
+                    <div>
+                        <strong>Cuidado integrado</strong>
+                        <span>Organização e eficiência</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration"></div>
 
         </section>
 
-        <section class="login-section" id="login">
 
-            <div class="login-copy">
-                <h2>ASSIST MED</h2>
+        <section class="about section" id="sobre">
 
-                <h3>Acesso ao sistema</h3>
+            <div class="section-heading">
+
+                <span class="section-label">SOBRE A PLATAFORMA</span>
+
+                <h2>
+                    Conheça a <span>ASSIST MED</span>
+                </h2>
 
                 <p>
-                    Bem-vindo à plataforma de gestão hospitalar.
-                    Entre com suas credenciais para acessar as
-                    funcionalidades disponíveis conforme seu
-                    perfil de usuário.
+                    Uma proposta de tecnologia voltada para transformar
+                    a organização e a administração dos serviços de saúde.
                 </p>
+
             </div>
 
-            <form class="login-form"
-                onsubmit="event.preventDefault(); alert('Demonstração: conecte este formulário ao sistema de autenticação.');">
+            <div class="about-grid">
 
-                <label for="email">Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    required
-                >
+                <div class="about-image">
 
-                <label for="senha">Senha</label>
-                <input
-                    type="password"
-                    id="senha"
-                    name="senha"
-                    required
-                >
+                    <img
+                        src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1100&q=85"
+                        alt="Profissional da área da saúde"
+                    >
 
-                <button type="submit">
-                    Entrar no sistema
-                </button>
+                </div>
 
-                <small>
-                    Seu nome de perfil no Canva não será compartilhado.
-                    Nunca envie senhas.
-                </small>
+                <div class="about-content">
 
-            </form>
+                    <h3>
+                        Mais organização para quem cuida de pessoas.
+                    </h3>
+
+                    <p>
+                        A ASSIST MED é uma proposta de sistema integrado
+                        de gestão hospitalar e clínica, desenvolvida para
+                        facilitar a administração dos serviços de saúde.
+                    </p>
+
+                    <p>
+                        A plataforma busca reunir diferentes setores em
+                        um único ambiente digital, permitindo organizar
+                        informações, acompanhar atendimentos e otimizar
+                        processos administrativos e operacionais.
+                    </p>
+
+                    <div class="about-highlight">
+                        <span class="highlight-symbol">✚</span>
+                        <div>
+                            <strong>Tecnologia a favor da saúde</strong>
+                            <p>
+                                Mais praticidade, integração e controle
+                                dos processos institucionais.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="resources section" id="recursos">
+
+            <div class="section-heading centered">
+
+                <span class="section-label">FUNCIONALIDADES</span>
+
+                <h2>
+                    Uma gestão mais <span>eficiente</span>
+                </h2>
+
+                <p>
+                    Recursos pensados para auxiliar na organização
+                    dos processos de uma instituição de saúde.
+                </p>
+
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">▦</div>
+
+                    <h3>Gestão integrada</h3>
+
+                    <p>
+                        Centralização das informações e integração
+                        dos diferentes setores da instituição.
+                    </p>
+
+                </article>
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">♙</div>
+
+                    <h3>Organização de atendimentos</h3>
+
+                    <p>
+                        Apoio ao acompanhamento dos atendimentos
+                        e à organização dos processos assistenciais.
+                    </p>
+
+                </article>
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">▤</div>
+
+                    <h3>Controle administrativo</h3>
+
+                    <p>
+                        Mais praticidade no gerenciamento de
+                        informações e rotinas administrativas.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="login-section" id="login">
+
+            <div class="login-background"></div>
+
+            <div class="login-container">
+
+                <div class="login-information">
+
+                    <span class="section-label">
+                        ÁREA RESTRITA
+                    </span>
+
+                    <h2>
+                        Bem-vindo à<br>
+                        <span>ASSIST MED.</span>
+                    </h2>
+
+                    <p>
+                        Acesse a plataforma utilizando suas credenciais
+                        para visualizar as funcionalidades disponíveis
+                        conforme seu perfil de usuário.
+                    </p>
+
+                    <div class="login-security">
+                        <span>✓</span>
+                        Ambiente de acesso demonstrativo
+                    </div>
+
+                </div>
+
+
+                <div class="login-box">
+
+                    <div class="login-box-header">
+
+                        <div class="login-symbol">✚</div>
+
+                        <h3>Acessar sistema</h3>
+
+                        <p>Informe seus dados para continuar.</p>
+
+                    </div>
+
+
+                    <form id="loginForm">
+
+                        <div class="form-group">
+
+                            <label for="email">E-mail</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="seuemail@exemplo.com"
+                                autocomplete="username"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <div class="password-label">
+
+                                <label for="senha">Senha</label>
+
+                                <button
+                                    type="button"
+                                    id="togglePassword"
+                                    class="show-password"
+                                >
+                                    Mostrar
+                                </button>
+
+                            </div>
+
+                            <input
+                                type="password"
+                                id="senha"
+                                name="senha"
+                                placeholder="Digite sua senha"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-options">
+
+                            <span>Área de acesso institucional</span>
+
+                            <a href="#" id="forgotPassword">
+                                Esqueceu a senha?
+                            </a>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="login-button"
+                            id="loginButton"
+                        >
+                            Entrar na plataforma
+                            <span>→</span>
+                        </button>
+
+
+                        <div
+                            id="message"
+                            class="message"
+                            role="status"
+                            aria-live="polite"
+                        ></div>
+
+                    </form>
+
+
+                    <div class="login-footer">
+                        <span>ASSIST MED</span>
+                        <p>Plataforma de gestão hospitalar</p>
+                    </div>
+
+                </div>
+
+            </div>
 
         </section>
 
     </main>
+
+
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo footer-logo">
+            <span class="logo-icon">+</span>
+            <span>ASSIST<span class="logo-highlight">MED</span></span>
+        </a>
+
+        <p>
+            © 2026 ASSIST MED. Projeto demonstrativo de gestão hospitalar.
+        </p>
+
+        <a href="#inicio">Voltar ao início ↑</a>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>
